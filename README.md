@@ -76,15 +76,18 @@ My primary contributions to this project included:
 - **Exploratory Data Analysis:** Conducted exploratory analysis to investigate energy consumption patterns, identify trends, missing values and relationships between sensor measurements.
 - **Model Evaluation:** Evaluated anomaly detection performance using reconstruction-based anomaly scores and classification metrics.
 
-## Case Study Paper
+## Academic Documentation
 
-This project was documented in the research paper *Time Series Processing, Anomaly Detection and Explanation*, developed as part of an academic case study at TU Dortmund University.
+This project was conducted as part of a Data Science case study at TU Dortmund University and was documented through a research paper and an accompanying presentation.
 
-The paper explores three deep-learning approaches for time-series anomaly detection: LSTM Autoencoder, Temporal Convolutional Autoencoder and Deep Generative Models with Hierarchical Latent Factors.
+The two documents provide further details about the problem definition, time-series data processing, anomaly detection approaches, experimental evaluation, findings and future improvements.
 
-**Co-author:** Rahul Poovassery
+- **Case Study Paper:** *Time Series Processing, Anomaly Detection and Explanation*
+  - [Read the Case Study Paper (PDF)](docs/case-study-paper.pdf)
 
-[Read the case study paper (PDF)](./docs/case-study-paper.pdf)
+- **Case Study Presentation:** Project presentation covering the methodology, LSTM Autoencoder, TCN, DGHL, experimental results and conclusions.
+  - [View the Case Study Presentation (PDF)](docs/case-study-presentation.pdf)
+  
 
 ## Authors
 
